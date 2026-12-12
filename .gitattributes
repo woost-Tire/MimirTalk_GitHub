@@ -1,2 +1,9 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Windows scripts must keep CRLF verbatim, otherwise GitHub ZIP downloads
+# produce LF-only .cmd/.ps1 files that cmd.exe / PowerShell fail to parse.
+*.cmd -text
+*.bat -text
+*.ps1 -text
+*.vbs -text
