@@ -121,6 +121,15 @@ mimirtalk_webui\data\ai_config.json
 - **AI 不回话 / 报 401**：Key 没填对或没额度，检查 `ai_config.json`。
 - **联系人名字字体不一样**：包内没带那个 25MB 的衬线字体（`noto-serif-sc-vf.ttf`，超过网页上传上限已移除），名字会自动回退到系统字体。如需还原，把该字体放回 `mimirtalk_webui/frontend/assets/fonts/` 即可。
 
+## 来源与致谢
+
+本项目基于 [**DaydDream/mimirtalk-webui**](https://github.com/DaydDream/mimirtalk-webui)（MIT 许可证）改造：
+
+- **底座**：深空之眼弥弥尔通讯风格聊天编辑器（可视化编辑对话与群聊、一键导出长图 PNG），作者 [DaydDream](https://github.com/DaydDream)；
+- **本仓库新增**：AI 角色聊天（OpenAI 兼容接口）、时间感知、聊天精简版、手机版、GitHub 发布版及启动器。
+
+感谢 DaydDream 的原项目。底座遵循 MIT 协议，本仓库亦沿用 MIT。
+
 ## 免责声明
 
 - 本项目为学习与个人使用目的的同人工具。
