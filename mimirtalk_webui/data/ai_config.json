@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "provider": "OpenAI-compatible",
+  "base_url": "https://api.deepseek.com/v1",
+  "api_key": "在这里填写你的 API Key",
+  "model": "deepseek-chat",
+  "temperature": 0.8,
+  "max_tokens": 700,
+  "timeout_seconds": 90
+}

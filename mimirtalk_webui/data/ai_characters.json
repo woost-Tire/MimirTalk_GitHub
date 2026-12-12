@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "note": "按角色 contact_id 配置 system_prompt。角色 ID 可在 chat_contacts.json 中查看。先只配置一个角色进行测试；未配置的角色会使用通用提示词。不要在此文件写 API Key。",
+  "characters": {}
+}

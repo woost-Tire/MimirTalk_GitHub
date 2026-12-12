@@ -1,0 +1,6 @@
+python312.zip
+.
+Lib\site-packages
+
+# Embedded runtime shipped with MimirTalk WebUI.
+# Includes Pillow for thumbnail/export rendering.

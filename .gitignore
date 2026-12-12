@@ -1,0 +1,22 @@
+# ===== 私人数据（你自己的聊天记录，千万别提交）=====
+mimirtalk_webui/data/projects/
+mimirtalk_webui/data/ai_memory/
+mimirtalk_webui/data/thumbnails/
+mimirtalk_webui/data/uploads/
+mimirtalk_webui/output/
+
+# ===== 注意 =====
+# mimirtalk_webui/data/ai_config.json 随包附带的是「占位版」（不含 Key），
+# 让你开箱即可看到文件位置。一旦你填了真实 Key，请把它加进下面这行，
+# 或者在提交前确认这个文件没有被 git 跟踪：
+# mimirtalk_webui/data/ai_config.json
+
+# ===== 缓存 =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
